@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<afc xmlns="http://www.mscsoftware.com/:vfc" xmlns:afc="http://www.mscsoftware.com/:afc">
+     <afc:Bibliography>
+          <File schema="afc" version="2.0.0.0" URI="mdids://sedan_demo/subsystems.tbl/Hybrid_auxiliary_IO.xml" publicationDate="2026-01-21 10:33:04+01:00"/>
+          <Revision version="2026.1"/>
+          <Corporation author="VI-grade" URI="http://www.vi-grade.com"/>
+          <Author user="mcavalletti" name="-unknown name-"/>
+          <Environment hostName="VITPGD00025" operatingSystem="MS Windows NT 10.0"/>
+          <Application name="VI-CarRealTime" version="2026.1"/>
+     </afc:Bibliography>
+     <afc:Units>
+          <afc:UnitSetting name="angle" current="radian"/>
+          <afc:UnitSetting name="current" current="ampere"/>
+          <afc:UnitSetting name="force" current="newton"/>
+          <afc:UnitSetting name="length" current="meter"/>
+          <afc:UnitSetting name="luminosity" current="candela"/>
+          <afc:UnitSetting name="mass" current="kg"/>
+          <afc:UnitSetting name="quantity" current="mole"/>
+          <afc:UnitSetting name="solidAngle" current="steradian"/>
+          <afc:UnitSetting name="temperature" current="kelvin"/>
+          <afc:UnitSetting name="time" current="sec"/>
+          <afc:UnitSetting name="frequency" current="Hz"/>
+     </afc:Units>
+     <Subsystem name="Hybrid_auxiliary_IO" active="true" userDefined="false">
+          <ParameterTree name="subsystem_parameters" active="true" userDefined="false">
+               <StringParameter name="subsystem_type" active="true" userDefined="false" value="custom_IO"/>
+               <ParameterTree name="plugin" active="true" userDefined="false">
+                    <IntParameter name="active" active="true" userDefined="false" value="1">
+                         <Comment userDefined="false">
+                           <![CDATA[Plugin dynamic library activity flag]]>
+                         </Comment>
+                    </IntParameter>
+                    <StringParameter name="library" active="true" userDefined="false" value="crt_iodll.dll">
+                         <Comment userDefined="false">
+                           <![CDATA[Dynamic link library name for plugin]]>
+                         </Comment>
+                    </StringParameter>
+                    <ParameterTree name="inputs" active="true" userDefined="false">
+                         <StringParameter name="input_1" active="true" userDefined="false" value="SOC"/>
+                         <StringParameter name="input_2" active="true" userDefined="false" value="Current"/>
+                         <StringParameter name="input_3" active="true" userDefined="false" value="Voltage"/>
+                         <StringParameter name="input_4" active="true" userDefined="false" value="Regen"/>
+                    </ParameterTree>
+                    <ParameterTree name="outputs" active="true" userDefined="false">
+                         <ParameterTree name="res1_out1" active="true" userDefined="false">
+                              <StringParameter name="result_set_component" active="true" userDefined="false" value="Battery.SOC"/>
+                              <StringParameter name="units" active="true" userDefined="false"/>
+                         </ParameterTree>
+                         <ParameterTree name="res1_out2" active="true" userDefined="false">
+                              <StringParameter name="result_set_component" active="true" userDefined="false" value="Battery.current"/>
+                              <StringParameter name="units" active="true" userDefined="false" value="Ampere"/>
+                         </ParameterTree>
+                         <ParameterTree name="res1_out3" active="true" userDefined="false">
+                              <StringParameter name="result_set_component" active="true" userDefined="false" value="Battery.voltage"/>
+                              <StringParameter name="units" active="true" userDefined="false" value="Volts"/>
+                         </ParameterTree>
+                         <ParameterTree name="res1_out4" active="true" userDefined="false">
+                              <StringParameter name="result_set_component" active="true" userDefined="false" value="Battery.regen"/>
+                              <StringParameter name="units" active="true" userDefined="false"/>
+                         </ParameterTree>
+                    </ParameterTree>
+               </ParameterTree>
+          </ParameterTree>
+     </Subsystem>
+</afc>

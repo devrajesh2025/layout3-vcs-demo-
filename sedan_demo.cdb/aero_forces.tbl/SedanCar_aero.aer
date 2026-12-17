@@ -1,0 +1,75 @@
+$---------------------------------------------------------------------MDI_HEADER
+[MDI_HEADER]
+FILE_TYPE  =  'aer'
+FILE_VERSION  =  5.00
+FILE_FORMAT  =  'ASCII'
+(COMMENTS)
+{comment_string}
+'Sample Aero Data'
+'NOTE: the user-defined unit tags are not supported within tables'
+'      They are accepted for single value parameters only.'
+$--------------------------------------------------------------------------UNITS
+[UNITS]
+(BASE)
+{length  force      angle       mass    time}
+'mm'   'N'   'degree'   'kg'    'sec'
+(USER)
+{unit_type    length  force  angle  mass  time  conversion}
+'kmh'            1       0      0      0    -1    277.77778
+$----------------------------------------------------------------TEST_CONDITIONS
+[TEST_CONDITIONS]
+reference_velocity   <kmh>             =  65
+reference_density                      =    1.0
+front_ride_height_min     =    0.0
+front_ride_height_max     =  800.0
+rear_ride_height_min      =    0.0
+rear_ride_height_max      =  800.0
+$----------------------------------------------------------------FRONT_DOWNFORCE
+[FRONT_DOWNFORCE]
+(Z_DATA)
+{rear_ride_height }
+0.0    
+200.0
+400.0
+600.0
+800.0
+(XY_DATA)
+{front_ride_height   downforce }
+0	-10	-10	-10	-10	-10
+200	-10	-10	-10	-10	-10
+400	-10	-10	-10	-10	-10
+600	-10	-10	-10	-10	-10
+800	-10	-10	-10	-10	-10
+$-----------------------------------------------------------------REAR_DOWNFORCE
+[REAR_DOWNFORCE]
+(Z_DATA)
+{rear_ride_height }
+0.0    
+200.0
+400.0
+600.0
+800.0
+(XY_DATA)
+{front_ride_height   downforce }
+0	-10	-10	-10	-10	-10
+200	-10	-10	-10	-10	-10
+400	-10	-10	-10	-10	-10
+600	-10	-10	-10	-10	-10
+800	-10	-10	-10	-10	-10
+$---------------------------------------------------------------------------DRAG
+[DRAG]
+(Z_DATA)
+{rear_ride_height }
+0.0    
+200.0
+400.0
+600.0
+800.0
+(XY_DATA)
+{front_ride_height   drag }
+0.0     283.56  283.56 283.56  283.56  283.56
+200.0   283.56  283.56 283.56  283.56  283.56
+400.0   283.56  283.56 283.56  283.56  283.56
+600.0   283.56  283.56 283.56  283.56  283.56
+800.0   283.56  283.56 283.56  283.56  283.56
+
