@@ -1180,7 +1180,7 @@
           },
           {
             "name": "radius",
-            "value": 100,
+            "value": 130,
             "meta": {
               "type": "float",
               "visible": false,
